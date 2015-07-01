@@ -12,7 +12,7 @@ Desert Eagle:
 
 SVD:
 
-![](http://gyazo.com/f28f9e45684b0f8b9ca7ef0577cc4a37)
+![](http://i.gyazo.com/f28f9e45684b0f8b9ca7ef0577cc4a37.png)
 
 AK74M:
 
