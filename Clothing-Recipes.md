@@ -12,8 +12,7 @@ White tshirt
 
 Blue tshirt
 
-http://i.gyazo.com/2d83f39583aca599056c16e22057d28b.png
-
+![](http://i.gyazo.com/2d83f39583aca599056c16e22057d28b.png)
 Red tshirt
 
 ![](http://i.gyazo.com/5125a7a69918cdceaa00f50c13e1a1a4.png)
