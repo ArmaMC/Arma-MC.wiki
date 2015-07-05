@@ -5,7 +5,7 @@ The machete is a semi common melee weapon found in civilian areas.
 * Craftable: No
 * Lootable: Yes
 * Grade: Civilian
-* Rarity: Common
+* Rarity: Semi Common
 * Type: Melee Weapon
 * Damage: 6 Half Hearts
 * 3D: Yes
