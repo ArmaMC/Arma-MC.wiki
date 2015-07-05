@@ -1,6 +1,6 @@
 ## Weapons
 1. [Ranged Weapons](https://github.com/ArmaMC/Arma-MC/wiki/Ranged-Weapons)
-2. 
+2. Melee Weapons
 
 ## Gear
 1. Head Gear
