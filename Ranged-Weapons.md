@@ -10,7 +10,7 @@ Ranged weapons are effective at taking enemies quickly and from a distance. To d
 5. [AKS-74U](https://github.com/ArmaMC/Arma-MC/wiki/AKS-74U)
 6. [MP7](https://github.com/ArmaMC/Arma-MC/wiki/MP7)
 7. [9A-91](https://github.com/ArmaMC/Arma-MC/wiki/9A-91)
-8. M4A1
+8. [M4A1](https://github.com/ArmaMC/Arma-MC/wiki/M4A1)
 9. AK74M
 10. AK74N
 11. AN94
