@@ -9,9 +9,9 @@ Melee weapons are weapons which, unlike firearms, do not use any ammunition and 
 * Karambit  (Coming Soon :P)
 
 **Tools**
-* Hatchet
-* Shovel
+* [Shovel](https://github.com/ArmaMC/Arma-MC/wiki/Shovel)
+* [Hatchet](https://github.com/ArmaMC/Arma-MC/wiki/Hatchet)
 
 **Others**
-* Baseball Bat
-* Stick
+* [Baseball Bat](https://github.com/ArmaMC/Arma-MC/wiki/Baseball-Bat)
+* [Stick](https://github.com/ArmaMC/Arma-MC/wiki/Stick)
