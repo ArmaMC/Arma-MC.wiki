@@ -11,7 +11,7 @@ The AKS-74U is pretty much the SMG variant of the AKM and has a decent size spre
 * 3D: Yes
 
 ## Gun Info
-* Magazine: Ammo (PM)
+* Magazine: Ammo (AK74M)
 * Bullet: Bullet 5_45x39
 * Magazine Size: 45 Bullets
 * Skins: 0
