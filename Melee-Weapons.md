@@ -3,7 +3,7 @@ Melee weapons are weapons which, unlike firearms, do not use any ammunition and 
 
 ## Overview
 **Knives**
-* Bayonet
+* [Bayonet](https://github.com/ArmaMC/Arma-MC/wiki/Bayonet)
 * Kitchen Knife
 * Machete
 * Karambit
