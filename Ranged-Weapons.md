@@ -2,7 +2,7 @@
 Ranged weapons are effective at taking enemies quickly and from a distance. To do so they need ammunition to function, and each weapon uses a different kind. Some ranged weapons have several types of ammunition such as a shotgun, which can fire buckshot(12 widespread low damage pellets) or slugs(single high-damage bullet). Ranged weapons can also have attachments added to them, in the form of sights, tacticals, grips, and barrels.
 
 
-## Guns
+## Overview
 1. Makarov
 2. Glock-17
 3. Desert Eagle
