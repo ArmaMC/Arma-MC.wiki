@@ -6,7 +6,7 @@ Ranged weapons are effective at taking enemies quickly and from a distance. To d
 1. [Makarov](https://github.com/ArmaMC/Arma-MC/wiki/Makarov)
 2. [Glock-17](https://github.com/ArmaMC/Arma-MC/wiki/Glock-17)
 3. [Desert Eagle](https://github.com/ArmaMC/Arma-MC/wiki/Desert-Eagle)
-4. BM-16
+4. [BM-16](https://github.com/ArmaMC/Arma-MC/wiki/BM-16)
 5. AKS-74U
 6. MP7
 7. 9A-91
