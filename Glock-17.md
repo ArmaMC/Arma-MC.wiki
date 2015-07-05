@@ -14,7 +14,7 @@ The Glock 17 is a semi common Civilian firearm but a more common police firearm.
 * Magazine: Ammo (Glock)
 * Bullet: Bullet 9x18
 * Magazine Size: 17 Bullets
-* Skins: 1
+* Skins: 14
 * Can modify: Yes
 
 ## Recipe
