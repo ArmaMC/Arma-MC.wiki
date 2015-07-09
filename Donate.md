@@ -5,4 +5,4 @@ For those who donate there are special benefits
 * Cape of your choice (Nothing explicit)
 * and the warm fuzzy feeling you supported us :)
 
-[https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=DXPZBW5NZGHL6&lc=US&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted](Donation link (Put your minecraft username in the Purpose Box))
+[Donate (Put your minecraft username in the Purpose Box)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=DXPZBW5NZGHL6&lc=US&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
